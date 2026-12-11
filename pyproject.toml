@@ -1,0 +1,23 @@
+[project]
+name = "yt2frames"
+version = "0.1.0"
+description = "Extract high-quality slide images from YouTube tutorials / lecture videos"
+requires-python = ">=3.10"
+dependencies = [
+    "yt-dlp[default]>=2025.11",
+    "av>=14",
+    "numpy>=1.26",
+    "opencv-python-headless>=4.9",
+    "pillow>=10",
+    "img2pdf>=0.5",
+]
+
+[project.scripts]
+yt2frames = "yt2frames.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["yt2frames"]
